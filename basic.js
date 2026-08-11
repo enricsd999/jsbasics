@@ -1,10 +1,8 @@
-console.log(3 + 3);
-console.log(3 - 3);
-console.log(3 / 3);
-console.log(3 * 3);
-console.log(6 % 3);
+const student = {
+  name: "Andi",
+  age: 20,
+  major: "Computer Science"
+};
 
-console.log(3 === "3");
-console.log(3 == "3");
-console.log(3 >= 3);
-console.log(3 < 3);
+console.log(student.name);
+console.log(student.age);

@@ -1,12 +1,3 @@
-console.log(1 + 1);
-console.log(1 - 1);
-console.log(1 * 1);
-console.log(1 / 1);
-console.log(1 % 1);
+const items = ["Keyboard", "Mouse", "Monitor"];
 
-console.log(3 > "3");
-console.log(3 >= "3");
-console.log(3 < "3");
-console.log(3 === "3");
-console.log(3 == "3");
-console.log(0 === false);
+console.log(items[0]);

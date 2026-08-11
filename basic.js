@@ -1,7 +1,10 @@
-const nama = "Chris";
+console.log(3 + 3);
+console.log(3 - 3);
+console.log(3 / 3);
+console.log(3 * 3);
+console.log(6 % 3);
 
-let name = "Alice";
-name = "Enrico";
-
-console.log(nama);
-console.log(name);
+console.log(3 === "3");
+console.log(3 == "3");
+console.log(3 >= 3);
+console.log(3 < 3);
